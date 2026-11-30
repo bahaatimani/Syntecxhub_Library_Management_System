@@ -1,0 +1,16 @@
+plugins {
+    id 'application'
+}
+
+group = 'com.syntecxhub'
+version = '1.0.0'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+application {
+    mainClass = 'com.syntecxhub.library.LibraryManagementSystem'
+}
